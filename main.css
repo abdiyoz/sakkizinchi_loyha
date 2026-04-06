@@ -1,0 +1,53 @@
+.header {
+    border: 1px solid red;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.header h1 {
+    border-color: blue;
+}
+.nav  {
+background-color: lightgreen;
+}
+.section{
+    background-color: lightblue;
+
+}
+.footer{
+    background-color: lightcoral;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
